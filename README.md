@@ -12,6 +12,4 @@ There are three main features of this app:
 
 You can test out the app for yourself at [https://suhailang.shinyapps.io/cereal_app/](https://suhailang.shinyapps.io/cereal_app/)
 
-## Reflection on Generative AI
-
-[Your reflection here]
+Please see reflection on generative AI at reflection.md! :-)
